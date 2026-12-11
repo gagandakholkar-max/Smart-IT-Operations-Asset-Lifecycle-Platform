@@ -1,0 +1,8 @@
+{
+  "name": "Smart IT Operations & Asset Lifecycle Platform",
+  "description": "Centralized relational IT asset lifecycle, support ticket, maintenance, warranty, and software license management platform with Core Java secure execution architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
